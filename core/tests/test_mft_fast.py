@@ -106,3 +106,22 @@ def test_Z4_k_sign_canonical_at_h0():
     assert g.k_symmetric_at_h0
     R = g.solve(np.linspace(0, 1.9, 40), np.linspace(-0.8, 0.8, 60))
     assert np.all(R["k"][np.abs(R["h"]) < 1e-9] >= 0)
+
+
+def _all_reps():
+    D = json.load(open(CORE / "group_files" / "groups.json"))
+    for name, G in D.items():
+        A = G["ADJOINT_REP"]
+        for i, a in enumerate(A if isinstance(A[0], list) else [A]):
+            yield name, i, np.real(np.array(G["FUNDAMENTAL_REP"], complex)), np.real(np.array(a, complex)), \
+                np.array(G["SIZE"], float)
+
+
+@pytest.mark.parametrize("name,i,F,A,S", list(_all_reps()), ids=lambda x: str(x) if isinstance(x, (str, int)) else "")
+def test_character_tables_are_orthogonal(name, i, F, A, S):
+    """Re chi_F and chi_A are real parts of nontrivial irreducible characters, so they are orthogonal to
+    the trivial character and to each other. Caught a sign typo in G6 (class 15 of the fundamental)."""
+    N = S.sum()
+    assert abs(S @ F) / N < 1e-9
+    assert abs(S @ A) / N < 1e-9
+    assert abs(S @ (F * A)) / N < 1e-9
