@@ -37,6 +37,6 @@ def exact_even(N):
 
 if __name__ == "__main__":
     with Pool(14) as p:
-        res = dict(p.map(ridge, [(N, k) for N in range(5, 13) for k in ("kink", "C")]))
+        res = dict(p.map(ridge, [(N, k) for N in range(4, 13) for k in ("kink", "C")]))
     res.update(dict(exact_even(N) for N in (4, 6, 8)))
     json.dump(res, open(sys.argv[1], "w"), indent=1)

@@ -61,10 +61,11 @@ Clement's definition (`Results_Analysis.ipynb`): T_p is the first β at which th
 
 C4_A5 4^(1) has no physical ridge crossing; the kink entry there sits on the γ>0 branch and is spurious.
 
-Z_N ridge-meets-line points (results/ZN_ridge_triple_points.json):
+Z_N ridge-meets-line points (results/ZN_ridge_triple_points.json). Z2 and Z3 have none. All Z_N entries (β_c1, β_c2, exact and ridge triple points) are global minima of the general mean field with subgroup and two-element seeds:
 
 | N | kink (γ, β) | C (γ, β) | Clement |
 |---|---|---|---|
+| 4 | (−0.302, 1.187) | (−0.297, 1.183) | (−0.38, 1.36) |
 | 5 | (−0.132, 1.156) | (−0.109, 1.140) | (−0.23, 1.30) |
 | 6 | (−0.035, 1.166) | (0.002, 1.142) | (0.0, 1.15) |
 | 7 | (0.053, 1.163) | (0.101, 1.135) | (0.09, 1.22) |
