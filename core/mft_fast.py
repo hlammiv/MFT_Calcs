@@ -83,6 +83,10 @@ class Group:
         # (e.g. a central element of order 2 acting as -1 in the fundamental, or even-N Z_N).
         key = lambda x: sorted(zip(np.round(x, 10), np.round(self.fA, 10), np.round(self.lw, 10)))
         self.h_symmetric = key(self.fF) == key(-self.fF)
+        # At h = 0, F(0,k) = F(0,-k) when the (fA, |C|) multiset is symmetric under fA -> -fA
+        # (e.g. Z4: fA = +1,-1,+1,-1). Used to put degenerate copies in a canonical k >= 0 form.
+        keyA = lambda x: sorted(zip(np.round(x, 10), np.round(self.lw, 10)))
+        self.k_symmetric_at_h0 = keyA(self.fA) == keyA(-self.fA)
 
     # -- class sums, batched over arrays h, k of any (equal) shape ------------------------
     def moments(self, h, k, second=False):
@@ -107,6 +111,38 @@ class Group:
         q = 2 * (self.d - 1)
         rh, rk = h - q * beta * t**3, k - q * gamma * u**3
         return self.d * np.array([sFF * rh + sFA * rk, sFA * rh + sAA * rk])
+
+    def derivs(self, h, k, beta, gamma):
+        """Analytic derivatives of a stationary point (h, k) along the couplings.
+
+        Implicit differentiation of r = (h - q beta t^3, k - q gamma u^3) = 0 with q = 2(d-1):
+        J dx = (q t^3, 0) d(beta) + (0, q u^3) d(gamma), with J = I - D S. Returns a dict with
+        t, u, the four moments' derivatives d{h,k,t,u}/d{beta,gamma}, and the order parameter
+        mu = 1 + u - 2t^2 (main.py convention) with its gamma derivative. Exact where numerical
+        differences across a branch switch are not."""
+        c, t, u, sFF, sFA, sAA = self.moments(h, k, second=True)
+        q = 2 * (self.d - 1)
+        Dh, Dk = 3 * q * beta * t**2, 3 * q * gamma * u**2
+        j11, j12, j21, j22 = 1 - Dh * sFF, -Dh * sFA, -Dk * sFA, 1 - Dk * sAA
+        det = j11 * j22 - j12 * j21
+        out = dict(t=t, u=u, mu=1 + u - 2 * t**2)
+        for name, r1, r2 in (("beta", q * t**3, 0.0 * t), ("gamma", 0.0 * u, q * u**3)):
+            dh = (j22 * r1 - j12 * r2) / det
+            dk = (-j21 * r1 + j11 * r2) / det
+            dt, du = sFF * dh + sFA * dk, sFA * dh + sAA * dk
+            out.update({f"dh_d{name}": dh, f"dk_d{name}": dk, f"dt_d{name}": dt, f"du_d{name}": du,
+                        f"dmu_d{name}": du - 4 * t * dt})
+        return out
+
+    def canonical(self, h, k):
+        """Representative of a symmetry-degenerate pair: |h| when h_symmetric, and |k| at h = 0
+        when k_symmetric_at_h0."""
+        h, k = np.array(h, float), np.array(k, float)
+        if self.h_symmetric:
+            h = np.abs(h)
+        if self.k_symmetric_at_h0:
+            k = np.where(np.abs(h) < 1e-9, np.abs(k), k)
+        return h, k
 
     # -- batched Newton on r(h, k) = 0 ------------------------------------------------------
     def newton(self, h, k, beta, gamma, iters=80, tol=1e-12, max_step=5.0):
@@ -168,8 +204,7 @@ class Group:
             idx[sl] = np.argmin(A[None] - b[sl, None] * B[None] - g[sl, None] * C[None], axis=1)
         h, k, F, good = self.newton(sh[idx], sk[idx], b, g)
         F = np.where(good, F, np.inf)
-        if self.h_symmetric:
-            h = np.abs(h)
+        h, k = self.canonical(h, k)
         for _ in range(sweeps):  # continuation: neighbours' solutions as starts
             changed = 0
             for ax in range(BB.ndim):
@@ -184,8 +219,7 @@ class Group:
                     mm = m[better]
                     h[mm], k[mm], F[mm] = h1[better], k1[better], F1[better]
                     changed += mm.size
-                    if self.h_symmetric:
-                        h = np.abs(h)
+                    h, k = self.canonical(h, k)
             if changed == 0:
                 break
         c, t, u = self.moments(h, k)

@@ -81,3 +81,28 @@ def test_symmetric_copies_are_not_reported_as_boundaries(name):
     bnd = g.boundaries(R)
     per_beta = np.unique(bnd[:, 0], return_counts=True)[1] if len(bnd) else np.array([0])
     assert per_beta.max() <= 3
+
+
+@pytest.mark.parametrize("name", ["Z6", "Z4", "BT", "S108"])
+def test_analytic_derivatives_match_finite_differences(name):
+    g = Group(name)
+    R = g.solve(np.linspace(0.5, 6, 8), np.linspace(-1, 1, 7))
+    h, k, b, ga = (R[q].ravel() for q in ("h", "k", "beta", "gamma"))
+    D = g.derivs(h, k, b, ga)
+    e = 1e-6
+    for var in ("beta", "gamma"):
+        db, dg = (e, 0) if var == "beta" else (0, e)
+        hp, kp, _, okp = g.newton(h, k, b + db, ga + dg)
+        hm, km, _, okm = g.newton(h, k, b - db, ga - dg)
+        ok = okp & okm
+        _, tp, up = g.moments(hp, kp)
+        _, tm, um = g.moments(hm, km)
+        np.testing.assert_allclose(D[f"du_d{var}"][ok], ((up - um) / (2 * e))[ok], rtol=1e-4, atol=1e-6)
+        np.testing.assert_allclose(D[f"dt_d{var}"][ok], ((tp - tm) / (2 * e))[ok], rtol=1e-4, atol=1e-6)
+
+
+def test_Z4_k_sign_canonical_at_h0():
+    g = Group("Z4")
+    assert g.k_symmetric_at_h0
+    R = g.solve(np.linspace(0, 1.9, 40), np.linspace(-0.8, 0.8, 60))
+    assert np.all(R["k"][np.abs(R["h"]) < 1e-9] >= 0)
