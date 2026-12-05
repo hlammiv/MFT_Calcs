@@ -98,5 +98,60 @@ def match(key_name, adj_idx=0, file=None):
             MF, MA = close(gF, gA, max_order=int(S.sum()) + 1)
             if len(MF) != S.sum():      # Re chi cannot tell a faithful irrep from a non-faithful twin
                 continue
-            return dict(DF=unitarize(MF), DA=unitarize(MA))
+            return dict(DF=unitarize(MF), DA=unitarize(MA), gF=gF, raw=MF)
     raise ValueError("no match")
+
+
+# ---- subgroup-seeded starts -------------------------------------------------------------
+def subgroups(r, name):
+    """Element indices of one representative of every conjugacy class of subgroups, from
+    <name>.words (GAP: generators of each representative as words in the group generators).
+    Each closure is checked against the order GAP reports."""
+    key = lambda m: tuple(np.round(m, 6).ravel().view(float))
+    idx = {key(m): i for i, m in enumerate(r["raw"])}
+    gF = r["gF"]; inv = [np.linalg.inv(g) for g in gF]
+    out = []
+    for l in open(f"{HERE}/{name}.words").read().replace("\\\n", "").split("\n")[1:]:
+        if not l.startswith("H "):
+            continue
+        size, words = l[2:].split(" ", 1); size = int(size)
+        gens = []
+        for w in eval(words, {"__builtins__": {}}):
+            m = np.eye(len(gF[0]), dtype=complex)
+            for a in w:
+                m = m @ (gF[a - 1] if a > 0 else inv[-a - 1])
+            gens.append(m)
+        H = close(gens, gens, max_order=size + 1)[0] if gens else np.eye(len(gF[0]), dtype=complex)[None]
+        el = sorted({idx[key(m)] for m in H})
+        if len(el) != size:
+            raise RuntimeError(f"{name}: subgroup closure {len(el)} != {size}")
+        out.append(np.array(el))
+    return out
+
+
+def verify(name, adj, beta, gamma, n_random=12, cut=6.0, seed=0):
+    """Global check of the class ansatz at (beta, gamma): relaxed starts from the class solution,
+    from every subgroup class H whose frozen free energy is within `cut` of the class one (uniform
+    on H at three strengths), and random sources. Returns (F_class - F_best, |top set| of best)."""
+    import sys
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from mft_fast import Group
+    r = match(name, adj); gm = GenMF(r["DF"], r["DA"]); g = Group(name, adj_idx=adj)
+    R = g.solve([beta], [gamma]); Fc = R["F"][0, 0]
+    fF = np.real(np.trace(r["DF"], axis1=1, axis2=2)) / gm.nF; fA = np.real(np.trace(r["DA"], axis1=1, axis2=2)) / gm.nA
+    rng = np.random.default_rng(seed)
+    S = [R["h"][0, 0] * fF + R["k"][0, 0] * fA]
+    for H in subgroups(r, name):
+        if 1 < len(H) < gm.n:
+            kF = np.real(np.trace(r["DF"][H].sum(0))) / len(H); kA = np.real(np.trace(r["DA"][H].sum(0))) / len(H)
+            FH = -gm.d * np.log(len(H)) - gm.q * (beta * kF / gm.nF + gamma * kA / gm.nA)
+            if FH - Fc < cut:
+                S += [s * np.isin(np.arange(gm.n), H) for s in (3.0, 8.0, 15.0)]
+    S += gm.starts(rng, n_random, 6 * max(beta, abs(gamma)) + 2)
+    best = (Fc, None)
+    for th in S:
+        F, x = gm.minimize(th + rng.normal(0, 0.05, gm.n), beta, gamma)
+        if F < best[0]:
+            best = (F, x)
+    top = 0 if best[1] is None else int((best[1] >= best[1].max() + np.log(1 - 1e-3)).sum())
+    return Fc - best[0], top, len(S)

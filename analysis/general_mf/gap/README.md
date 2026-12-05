@@ -17,3 +17,7 @@ H-invariant directions in each irrep). `export4.g` and `subgroups.g` expect G, N
 
 Each irrep pair is matched to groups.json by the multiset of (Re chi_F, Re chi_A, |C|) over classes;
 for C4_A5 only a non-faithful 4-dim irrep matches.
+
+`words.g` (needs G, NAME) writes `<NAME>.words`. It holds generators of one representative of every subgroup class, as words in `GeneratorsOfGroup(G)`. Run it in the same session as `export4.g` to be safe.
+
+`c2880b.g` picks a maximal subgroup whose representative can change between sessions. So `SL2_9_d_C2_d_C2.g4` and `.words` were regenerated together, in one session, with `Read("mat/export4.g.noquit"); Read("w/words.g");`. `general_mf.subgroups` checks every closure against GAP's order, and the tests compare the (|H|, k_F, k_A) multiset with `.sub`.

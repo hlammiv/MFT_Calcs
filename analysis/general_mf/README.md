@@ -18,10 +18,33 @@
   where k counts the H-invariant directions. The ansatz only contains H = G and H = {1}, so this lists every subgroup that beats it, and where.
 
 ## Results
-Every β_c1, every β_c2 (BI: 3.59(5); none for SU(3), SU(4)) and every ridge triple point in `analysis/triple_points` is a global minimum of F[p] (ΔF ≤ 1e−13), **except:**
-- **A5 3^(0) and 3^(1):** both ridge triple points are wrong (ΔF ≈ 4–5), and so is Clement's (ΔF ≈ 5.8). The A4 subgroup phase takes over from β ≈ 4.3 at γ < −1.6: k_F = 1, k_A = 0, F = −4 ln 12 − 1.5β.
-- **A5 5^(0):** the C-ridge triple point is wrong (ΔF ≈ 0.84); the kink one is fine.
+`verify_all.py` runs `general_mf.verify` on all 86 quoted points in `points/` (results in `results/verify_all.json`). `verify` relaxes starts seeded on every subgroup class (words exported by `gap/words.g`), not just random sources.
+
+- **Holds (ΔF ≤ 1e−12):**
+  - every β_c1;
+  - every β_c2 (BI: 3.59(5); none for SU(3), SU(4));
+  - every kink ridge triple point outside A5 / C4_A5.
+- **Fails:**
+
+  | Group, adjoint | Triple point | (β, γ) | ΔF | Winning state |
+  |---|---|---|---|---|
+  | A5, 3^(0) and 3^(1) | kink | (6.940, −4.250) | 3.97 | A4 |
+  | | C | (7.437, −4.786) | 4.72 | A4 |
+  | | Clement | (8.43, −5.79) | 5.76 | A4 |
+  | A5, 5^(0) | kink | (5.007, −2.307) | 1.07 | A4 |
+  | | C | (5.322, −2.654) | 1.54 | A4 |
+  | | Clement | (6.78, −4.16) | 2.67 | A4 |
+  | C4_6_S5, 5^(3) | C | (9.189, −5.138) | 1.20 | Z3 |
+  | SL2_9_d_C2, 5^(0) | C | (10.998, −6.209) | 0.94 | Z3 |
+  | SL2_9_d_C2_d_C2, 5^(2) | C | (12.191, −6.946) | 0.77 | Z3 |
+  | A5_d_C8, 5^(1) | C | (7.841, −3.787) | 0.13 | Z3 |
+
+  - The kink triple points of the four non-A5 adjoints survive.
+  - The full A5 diagram, which replaces A5's ridge triple points with exact ones, is in `a5/`.
 - **C4_A5:** its fundamental in `groups.json` is not faithful (the kernel is the C4 centre). It is A5's 4-dim irrep pulled back, so every C4_A5 result equals A5's.
+- **Correction (earlier, d59bd71):**
+  - That commit's check used random sources only. It missed A5 5^(0) kink and the four Z3 cases above.
+  - A frozen subgroup bound (`subphase.py`) is not enough either. For A5_d_C8 5^(1) C, the frozen Z3 state lies 1.32 above the class state, but the relaxed one lies 0.13 below.
 
 ## Phases the ansatz misses
 All of these lie at larger β and more negative γ than the table entries.

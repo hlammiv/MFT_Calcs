@@ -42,3 +42,40 @@ def test_A5_ridge_triple_point_is_preempted_by_the_A4_subgroup_phase():
     best = min(gm.minimize(th, b, ga)[0] for th in gm.starts(rng, 30, 6 * b))
     assert F_class - best > 3.0
     assert best <= -4 * np.log(12) - 1.5 * b + 1e-9
+
+
+@pytest.mark.parametrize("name", ["BT", "S108", "A5", "SL2_9_d_C2_d_C2"])
+def test_subgroup_words_rebuild_every_subgroup_class(name):
+    """<name>.words (GAP) must rebuild one subgroup per class, with GAP's orders (checked inside
+    subgroups()) and the invariant-direction counts in <name>.sub."""
+    from collections import Counter
+    sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "analysis" / "general_mf"))
+    from general_mf import subgroups
+    from subphase import load
+    r = match(name)
+    Hs = subgroups(r, name)
+    k = lambda D, H: int(round(np.real(np.trace(D[H].sum(0))) / len(H)))
+    assert Counter((len(H), k(r["DF"], H), k(r["DA"], H)) for H in Hs) == Counter(load(name)[0])
+
+
+def test_verify_catches_the_A4_phase_that_random_starts_miss():
+    """A5 5^(0) kink ridge triple point: random sources alone stay in the class state, the
+    subgroup-seeded check finds the A4 phase 1.07 lower."""
+    from general_mf import verify
+    d, top, _ = verify("A5", 2, 5.007, -2.307)
+    assert top == 12 and abs(d - 1.0738) < 1e-3
+
+
+def test_A5_disordered_to_A4_line_is_flat():
+    """Neither the disordered nor the A4 state depends on gamma (k_A = 0 on A4), so their line is
+    gamma-independent; links leaking off A4 move it below the frozen value 8/3 ln 5 = 4.29183."""
+    from scipy.optimize import brentq
+    r = match("A5")
+    gm = GenMF(r["DF"], r["DA"])
+    from general_mf import subgroups
+    A4 = next(H for H in subgroups(r, "A5") if len(H) == 12)
+    th = 10.0 * np.isin(np.arange(gm.n), A4)
+    def dF(b, ga):
+        return gm.minimize(th, b, ga)[0] - (-4 * np.log(60))
+    for ga in (-3.0, -12.0):
+        assert abs(brentq(dF, 4.0, 4.6, args=(ga,), xtol=1e-10) - 4.2883316) < 1e-6
