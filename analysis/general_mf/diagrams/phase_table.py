@@ -68,7 +68,8 @@ def main():
         if r is None:
             out.append(r"\hline"); continue
         g, adj, ex, tps = r
-        out.append(f"{g} & {adj} & {ex} & {'; '.join(tps)} \\\\")
+        # ragged right in the p column without the array package; \raggedright redefines \\ there
+        out.append(f"{g} & {adj} & {ex} & \\raggedright {'; '.join(tps)} \\tabularnewline")
     out += [r"\hline\hline", r"\end{tabular}", r"\end{table*}"]
     (HERE / "results" / "phase_table.tex").write_text("\n".join(out) + "\n")
     print("\n".join(out))
