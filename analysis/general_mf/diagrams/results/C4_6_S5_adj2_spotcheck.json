@@ -1,0 +1,39 @@
+{
+ "points": 469,
+ "worse": 4,
+ "other_phase": 0,
+ "worst": [
+  {
+   "beta": 16.2,
+   "gamma": -14.0,
+   "gain": 0.025569029272936916,
+   "stored": "('NC',)",
+   "found": "('NC',)",
+   "n_starts": 81
+  },
+  {
+   "beta": 15.75,
+   "gamma": -12.5,
+   "gain": 0.01617768785343543,
+   "stored": "('NC',)",
+   "found": "('NC',)",
+   "n_starts": 81
+  },
+  {
+   "beta": 13.95,
+   "gamma": -18.0,
+   "gain": 0.004180081755176701,
+   "stored": "('H', 6)",
+   "found": "('H', 6)",
+   "n_starts": 81
+  },
+  {
+   "beta": 17.1,
+   "gamma": -13.0,
+   "gain": 0.002149762837667879,
+   "stored": "('NC',)",
+   "found": "('NC',)",
+   "n_starts": 81
+  }
+ ]
+}

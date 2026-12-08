@@ -1,0 +1,11 @@
+# large intermediate states (regenerate with the pipeline below)
+*.pkl
+results/rows/
+remote/
+__pycache__/
+# logs and machine-specific launch scripts
+*.log
+*.sh
+# raw diagram.py figures (superseded by figures/clean)
+figures/*.png
+figures/*.pdf

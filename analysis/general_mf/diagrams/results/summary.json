@@ -1,0 +1,2928 @@
+{
+ "A5_adj0": {
+  "diagram": "A5_adj0",
+  "unresolved_points": 0,
+  "group": "A5",
+  "adj": 0,
+  "adjoint_label": "3^{(0)}",
+  "window": {
+   "beta": [
+    0.35,
+    14.0
+   ],
+   "gamma": [
+    -14.0,
+    4.0
+   ]
+  },
+  "phases": [
+   {
+    "name": "ordered",
+    "points": 759,
+    "structure": {},
+    "beta": [
+     0.35,
+     14.0
+    ],
+    "gamma": [
+     -8.681818181818182,
+     4.0
+    ]
+   },
+   {
+    "name": "links on A4",
+    "points": 610,
+    "structure": {},
+    "beta": [
+     4.55,
+     14.0
+    ],
+    "gamma": [
+     -14.0,
+     -2.136363636363635
+    ]
+   },
+   {
+    "name": "disordered",
+    "points": 431,
+    "structure": {},
+    "beta": [
+     0.35,
+     4.2
+    ],
+    "gamma": [
+     -14.0,
+     2.3636363636363633
+    ]
+   }
+  ],
+  "triple_points": [
+   {
+    "beta": 4.288331610620895,
+    "gamma": -1.5594331328655464,
+    "phases": [
+     "disordered",
+     "links on A4",
+     "ordered"
+    ],
+    "exact": true
+   }
+  ]
+ },
+ "A5_adj2": {
+  "diagram": "A5_adj2",
+  "unresolved_points": 1,
+  "group": "A5",
+  "adj": 2,
+  "adjoint_label": "5^{(0)}",
+  "window": {
+   "beta": [
+    0.35,
+    14.0
+   ],
+   "gamma": [
+    -14.0,
+    4.0
+   ]
+  },
+  "phases": [
+   {
+    "name": "ordered",
+    "points": 731,
+    "structure": {},
+    "beta": [
+     0.35,
+     14.0
+    ],
+    "gamma": [
+     -7.454545454545454,
+     4.0
+    ]
+   },
+   {
+    "name": "links on A4",
+    "points": 489,
+    "structure": {},
+    "beta": [
+     4.55,
+     14.0
+    ],
+    "gamma": [
+     -14.0,
+     -2.136363636363635
+    ]
+   },
+   {
+    "name": "disordered",
+    "points": 431,
+    "structure": {},
+    "beta": [
+     0.35,
+     4.2
+    ],
+    "gamma": [
+     -14.0,
+     2.3636363636363633
+    ]
+   },
+   {
+    "name": "links on Z3",
+    "points": 149,
+    "structure": {},
+    "beta": [
+     6.65,
+     14.0
+    ],
+    "gamma": [
+     -12.772727272727273,
+     -3.3636363636363633
+    ]
+   }
+  ],
+  "triple_points": [
+   {
+    "beta": 4.288331610620906,
+    "gamma": -1.5630794024303878,
+    "phases": [
+     "disordered",
+     "links on A4",
+     "ordered"
+    ],
+    "exact": true
+   },
+   {
+    "beta": 5.939289280042884,
+    "gamma": -2.8156413254054997,
+    "phases": [
+     "links on A4",
+     "links on Z3",
+     "ordered"
+    ],
+    "exact": true
+   }
+  ]
+ },
+ "A5_d_C8_adj0": {
+  "diagram": "A5_d_C8_adj0",
+  "unresolved_points": 1,
+  "group": "A5_d_C8",
+  "adj": 0,
+  "adjoint_label": "4^{(2)}",
+  "window": {
+   "beta": [
+    0.45,
+    18.0
+   ],
+   "gamma": [
+    -16.0,
+    4.0
+   ]
+  },
+  "phases": [
+   {
+    "name": "ordered",
+    "points": 723,
+    "structure": {},
+    "beta": [
+     1.35,
+     18.0
+    ],
+    "gamma": [
+     -8.727272727272727,
+     4.0
+    ]
+   },
+   {
+    "name": "disordered",
+    "points": 608,
+    "structure": {},
+    "beta": [
+     0.45,
+     7.65
+    ],
+    "gamma": [
+     -16.0,
+     3.09090909090909
+    ]
+   },
+   {
+    "name": "non-class (not a class function)",
+    "points": 256,
+    "structure": {
+     "pair {1,g}, <g> = Z8": 231,
+     "11 elements, generating order 480": 25
+    },
+    "beta": [
+     9.45,
+     18.0
+    ],
+    "gamma": [
+     -16.0,
+     -6.0
+    ]
+   },
+   {
+    "name": "links on Z3",
+    "points": 209,
+    "structure": {},
+    "beta": [
+     8.1,
+     12.6
+    ],
+    "gamma": [
+     -16.0,
+     -5.090909090909092
+    ]
+   },
+   {
+    "name": "links on Z4 (centre)",
+    "points": 4,
+    "structure": {},
+    "beta": [
+     0.45,
+     0.9
+    ],
+    "gamma": [
+     3.545454545454543,
+     4.0
+    ]
+   }
+  ],
+  "triple_points": [
+   {
+    "beta": 0.9184175505117605,
+    "gamma": 3.191645593671284,
+    "phases": [
+     "disordered",
+     "links on Z4 (centre)",
+     "ordered"
+    ],
+    "exact": true
+   },
+   {
+    "beta": 7.896039408622887,
+    "gamma": -4.833960375293881,
+    "phases": [
+     "disordered",
+     "links on Z3",
+     "ordered"
+    ],
+    "exact": true
+   },
+   {
+    "beta": 9.28125,
+    "gamma": -5.943181818181818,
+    "phases": [
+     "links on Z3",
+     "non-class (not a class function)",
+     "ordered"
+    ],
+    "exact": false
+   }
+  ]
+ },
+ "A5_d_C8_adj1": {
+  "diagram": "A5_d_C8_adj1",
+  "unresolved_points": 0,
+  "group": "A5_d_C8",
+  "adj": 1,
+  "adjoint_label": "5^{(1)}",
+  "window": {
+   "beta": [
+    0.5,
+    20.0
+   ],
+   "gamma": [
+    -20.0,
+    4.0
+   ]
+  },
+  "phases": [
+   {
+    "name": "ordered",
+    "points": 656,
+    "structure": {},
+    "beta": [
+     0.5,
+     20.0
+    ],
+    "gamma": [
+     -10.727272727272728,
+     4.0
+    ]
+   },
+   {
+    "name": "disordered",
+    "points": 586,
+    "structure": {},
+    "beta": [
+     0.5,
+     8.0
+    ],
+    "gamma": [
+     -20.0,
+     3.4545454545454533
+    ]
+   },
+   {
+    "name": "links on Z3",
+    "points": 529,
+    "structure": {},
+    "beta": [
+     8.0,
+     20.0
+    ],
+    "gamma": [
+     -20.0,
+     -4.181818181818183
+    ]
+   },
+   {
+    "name": "non-class (not a class function)",
+    "points": 29,
+    "structure": {
+     "6 elements, generating SL(2,3)": 29
+    },
+    "beta": [
+     8.5,
+     10.5
+    ],
+    "gamma": [
+     -20.0,
+     -15.090909090909092
+    ]
+   }
+  ],
+  "triple_points": [
+   {
+    "beta": 7.781308410053148,
+    "gamma": -3.7198137403337443,
+    "phases": [
+     "disordered",
+     "links on Z3",
+     "ordered"
+    ],
+    "exact": true
+   },
+   {
+    "beta": 8.25,
+    "gamma": -14.818181818181818,
+    "phases": [
+     "disordered",
+     "links on Z3",
+     "non-class (not a class function)"
+    ],
+    "exact": false
+   }
+  ]
+ },
+ "A5_d_C8_adj2": {
+  "diagram": "A5_d_C8_adj2",
+  "unresolved_points": 6,
+  "group": "A5_d_C8",
+  "adj": 2,
+  "adjoint_label": "6^{(1)}",
+  "window": {
+   "beta": [
+    0.6,
+    24.0
+   ],
+   "gamma": [
+    -28.0,
+    4.0
+   ]
+  },
+  "phases": [
+   {
+    "name": "ordered",
+    "points": 622,
+    "structure": {},
+    "beta": [
+     1.2,
+     24.0
+    ],
+    "gamma": [
+     -14.909090909090908,
+     4.0
+    ]
+   },
+   {
+    "name": "disordered",
+    "points": 601,
+    "structure": {},
+    "beta": [
+     0.6,
+     9.6
+    ],
+    "gamma": [
+     -28.0,
+     2.5454545454545467
+    ]
+   },
+   {
+    "name": "links on A4",
+    "points": 546,
+    "structure": {},
+    "beta": [
+     10.2,
+     24.0
+    ],
+    "gamma": [
+     -28.0,
+     -6.18181818181818
+    ]
+   },
+   {
+    "name": "non-class (not a class function)",
+    "points": 29,
+    "structure": {
+     "pair {1,g}, <g> = Z8": 17,
+     "11 elements, generating order 480": 12
+    },
+    "beta": [
+     14.999999999999998,
+     24.0
+    ],
+    "gamma": [
+     -17.81818181818182,
+     -9.818181818181817
+    ]
+   },
+   {
+    "name": "links on Z4 (centre)",
+    "points": 2,
+    "structure": {},
+    "beta": [
+     0.6,
+     0.6
+    ],
+    "gamma": [
+     3.2727272727272734,
+     4.0
+    ]
+   }
+  ],
+  "triple_points": [
+   {
+    "beta": 0.9184039862980947,
+    "gamma": 3.191659028474995,
+    "phases": [
+     "disordered",
+     "links on Z4 (centre)",
+     "ordered"
+    ],
+    "exact": true
+   },
+   {
+    "beta": 9.760382545970138,
+    "gamma": -5.754880582386926,
+    "phases": [
+     "disordered",
+     "links on A4",
+     "ordered"
+    ],
+    "exact": true
+   },
+   {
+    "beta": 15.203629828554886,
+    "gamma": -10.061142910238322,
+    "phases": [
+     "links on A4",
+     "non-class (not a class function)",
+     "ordered"
+    ],
+    "exact": true
+   }
+  ]
+ },
+ "BI_adj0": {
+  "diagram": "BI_adj0",
+  "unresolved_points": 1,
+  "group": "BI",
+  "adj": 0,
+  "adjoint_label": "[3.0, 3.0, 0.0, -1.0, -0.61803398875, 1.61803398875, 0.0, 1.61803398875, -0.61803398875]",
+  "window": {
+   "beta": [
+    0.25,
+    10.0
+   ],
+   "gamma": [
+    -12.0,
+    4.0
+   ]
+  },
+  "phases": [
+   {
+    "name": "ordered",
+    "points": 963,
+    "structure": {},
+    "beta": [
+     0.5,
+     10.0
+    ],
+    "gamma": [
+     -12.0,
+     4.0
+    ]
+   },
+   {
+    "name": "disordered",
+    "points": 550,
+    "structure": {},
+    "beta": [
+     0.25,
+     4.25
+    ],
+    "gamma": [
+     -12.0,
+     2.5454545454545467
+    ]
+   },
+   {
+    "name": "non-class (not a class function)",
+    "points": 283,
+    "structure": {
+     "4 elements, generating order 120": 242,
+     "pair {1,g}, <g> = Z10": 30,
+     "3 elements, generating order 120": 11
+    },
+    "beta": [
+     3.25,
+     10.0
+    ],
+    "gamma": [
+     -12.0,
+     -1.09090909090909
+    ]
+   },
+   {
+    "name": "links on Z2 (centre)",
+    "points": 4,
+    "structure": {},
+    "beta": [
+     0.25,
+     0.25
+    ],
+    "gamma": [
+     2.90909090909091,
+     4.0
+    ]
+   }
+  ],
+  "triple_points": [
+   {
+    "beta": 0.46105740705935955,
+    "gamma": 2.725139167261034,
+    "phases": [
+     "disordered",
+     "links on Z2 (centre)",
+     "ordered"
+    ],
+    "exact": true
+   },
+   {
+    "beta": 3.375,
+    "gamma": -2.0,
+    "phases": [
+     "disordered",
+     "non-class (not a class function)",
+     "ordered"
+    ],
+    "exact": false
+   },
+   {
+    "beta": 3.875,
+    "gamma": -5.2727272727272725,
+    "phases": [
+     "disordered",
+     "non-class (not a class function)",
+     "ordered"
+    ],
+    "exact": false
+   },
+   {
+    "beta": 3.15625,
+    "gamma": -0.9545454545454541,
+    "phases": [
+     "disordered",
+     "non-class (not a class function)",
+     "ordered"
+    ],
+    "exact": false
+   }
+  ]
+ },
+ "BO_adj0": {
+  "diagram": "BO_adj0",
+  "unresolved_points": 2,
+  "group": "BO",
+  "adj": 0,
+  "adjoint_label": "[3.0, 3.0, -1.0, -1.0, 0.0, 0.0, 1.0, 1.0]",
+  "window": {
+   "beta": [
+    0.2,
+    8.0
+   ],
+   "gamma": [
+    -10.0,
+    3.0
+   ]
+  },
+  "phases": [
+   {
+    "name": "disordered",
+    "points": 677,
+    "structure": {},
+    "beta": [
+     0.2,
+     4.199999999999999
+    ],
+    "gamma": [
+     -10.0,
+     2.113636363636365
+    ]
+   },
+   {
+    "name": "ordered",
+    "points": 595,
+    "structure": {},
+    "beta": [
+     0.6,
+     8.0
+    ],
+    "gamma": [
+     -10.0,
+     3.0
+    ]
+   },
+   {
+    "name": "non-class (not a class function)",
+    "points": 522,
+    "structure": {
+     "pair {1,g}, <g> = Z6": 339,
+     "pair {1,g}, <g> = Z8": 144,
+     "4 elements, generating order 48": 36,
+     "3 elements, generating order 48": 3
+    },
+    "beta": [
+     3.4,
+     8.0
+    ],
+    "gamma": [
+     -10.0,
+     -2.0227272727272725
+    ]
+   },
+   {
+    "name": "links on Z2 (centre)",
+    "points": 6,
+    "structure": {},
+    "beta": [
+     0.2,
+     0.4
+    ],
+    "gamma": [
+     2.40909090909091,
+     3.0
+    ]
+   }
+  ],
+  "triple_points": [
+   {
+    "beta": 0.45968671481772344,
+    "gamma": 2.1178395234015923,
+    "phases": [
+     "disordered",
+     "links on Z2 (centre)",
+     "ordered"
+    ],
+    "exact": true
+   },
+   {
+    "beta": 3.323278512847163,
+    "gamma": -1.7200970157726994,
+    "phases": [
+     "disordered",
+     "non-class (not a class function)",
+     "ordered"
+    ],
+    "exact": true
+   },
+   {
+    "beta": 4.2299387555202665,
+    "gamma": -9.404864477030541,
+    "phases": [
+     "disordered",
+     "non-class (not a class function)",
+     "ordered"
+    ],
+    "exact": true
+   }
+  ]
+ },
+ "BT_adj0": {
+  "diagram": "BT_adj0",
+  "unresolved_points": 1,
+  "group": "BT",
+  "adj": 0,
+  "adjoint_label": "[3.0, 3.0, -1.0, 0.0, 0.0, 0.0, 0.0]",
+  "window": {
+   "beta": [
+    0.2,
+    8.0
+   ],
+   "gamma": [
+    -10.0,
+    3.0
+   ]
+  },
+  "phases": [
+   {
+    "name": "disordered",
+    "points": 643,
+    "structure": {},
+    "beta": [
+     0.2,
+     4.0
+    ],
+    "gamma": [
+     -10.0,
+     1.5227272727272734
+    ]
+   },
+   {
+    "name": "ordered",
+    "points": 633,
+    "structure": {},
+    "beta": [
+     0.6,
+     8.0
+    ],
+    "gamma": [
+     -3.795454545454545,
+     3.0
+    ]
+   },
+   {
+    "name": "non-class (not a class function)",
+    "points": 514,
+    "structure": {
+     "pair {1,g}, <g> = Z6": 480,
+     "3 elements, generating SL(2,3)": 21,
+     "6 elements, generating SL(2,3)": 12,
+     "4 elements, generating SL(2,3)": 1
+    },
+    "beta": [
+     3.4,
+     8.0
+    ],
+    "gamma": [
+     -10.0,
+     -2.0227272727272725
+    ]
+   },
+   {
+    "name": "links on Z2 (centre)",
+    "points": 10,
+    "structure": {},
+    "beta": [
+     0.2,
+     0.4
+    ],
+    "gamma": [
+     1.8181818181818183,
+     3.0
+    ]
+   }
+  ],
+  "triple_points": [
+   {
+    "beta": 0.45939849290612056,
+    "gamma": 1.6563418037426902,
+    "phases": [
+     "disordered",
+     "links on Z2 (centre)",
+     "ordered"
+    ],
+    "exact": true
+   },
+   {
+    "beta": 3.3353564662835242,
+    "gamma": -1.9574411245845658,
+    "phases": [
+     "disordered",
+     "non-class (not a class function)",
+     "ordered"
+    ],
+    "exact": true
+   }
+  ]
+ },
+ "C4_6_S5_adj0": {
+  "diagram": "C4_6_S5_adj0",
+  "unresolved_points": 0,
+  "group": "C4_6_S5",
+  "adj": 0,
+  "adjoint_label": "4^{(4)}",
+  "window": {
+   "beta": [
+    0.35,
+    14.0
+   ],
+   "gamma": [
+    -12.0,
+    4.0
+   ]
+  },
+  "phases": [
+   {
+    "name": "disordered",
+    "points": 753,
+    "structure": {},
+    "beta": [
+     0.35,
+     8.75
+    ],
+    "gamma": [
+     -12.0,
+     3.6363636363636367
+    ]
+   },
+   {
+    "name": "ordered",
+    "points": 752,
+    "structure": {},
+    "beta": [
+     0.35,
+     14.0
+    ],
+    "gamma": [
+     -6.181818181818182,
+     4.0
+    ]
+   },
+   {
+    "name": "non-class (not a class function)",
+    "points": 295,
+    "structure": {
+     "pair {1,g}, <g> = Z12": 295
+    },
+    "beta": [
+     8.05,
+     14.0
+    ],
+    "gamma": [
+     -12.0,
+     -5.454545454545454
+    ]
+   }
+  ],
+  "triple_points": [
+   {
+    "beta": 7.875,
+    "gamma": -5.636363636363637,
+    "phases": [
+     "disordered",
+     "non-class (not a class function)",
+     "ordered"
+    ],
+    "exact": false
+   }
+  ]
+ },
+ "C4_6_S5_adj1": {
+  "diagram": "C4_6_S5_adj1",
+  "unresolved_points": 2,
+  "group": "C4_6_S5",
+  "adj": 1,
+  "adjoint_label": "5^{(3)}",
+  "window": {
+   "beta": [
+    0.5,
+    20.0
+   ],
+   "gamma": [
+    -22.0,
+    4.0
+   ]
+  },
+  "phases": [
+   {
+    "name": "disordered",
+    "points": 724,
+    "structure": {},
+    "beta": [
+     0.5,
+     11.0
+    ],
+    "gamma": [
+     -22.0,
+     2.81818181818182
+    ]
+   },
+   {
+    "name": "ordered",
+    "points": 618,
+    "structure": {},
+    "beta": [
+     1.0,
+     20.0
+    ],
+    "gamma": [
+     -11.363636363636363,
+     4.0
+    ]
+   },
+   {
+    "name": "non-class (not a class function)",
+    "points": 244,
+    "structure": {
+     "pair {1,g}, <g> = Z3": 129,
+     "3 elements, generating Z3": 85,
+     "links on Z3": 20,
+     "5 elements, generating order 120": 10
+    },
+    "beta": [
+     10.5,
+     20.0
+    ],
+    "gamma": [
+     -22.0,
+     -10.772727272727272
+    ]
+   },
+   {
+    "name": "links on Z3",
+    "points": 212,
+    "structure": {},
+    "beta": [
+     9.0,
+     20.0
+    ],
+    "gamma": [
+     -18.454545454545453,
+     -4.863636363636363
+    ]
+   },
+   {
+    "name": "links on Z4 (centre)",
+    "points": 2,
+    "structure": {},
+    "beta": [
+     0.5,
+     0.5
+    ],
+    "gamma": [
+     3.40909090909091,
+     4.0
+    ]
+   }
+  ],
+  "triple_points": [
+   {
+    "beta": 0.918408583025205,
+    "gamma": 3.1916544197018775,
+    "phases": [
+     "disordered",
+     "links on Z4 (centre)",
+     "ordered"
+    ],
+    "exact": true
+   },
+   {
+    "beta": 8.496274090659261,
+    "gamma": -4.3995038483259075,
+    "phases": [
+     "disordered",
+     "links on Z3",
+     "ordered"
+    ],
+    "exact": true
+   },
+   {
+    "beta": 10.275395273601323,
+    "gamma": -10.352529484420927,
+    "phases": [
+     "disordered",
+     "links on Z3",
+     "non-class (not a class function)"
+    ],
+    "exact": true
+   }
+  ]
+ },
+ "C4_6_S5_adj2": {
+  "diagram": "C4_6_S5_adj2",
+  "unresolved_points": 0,
+  "group": "C4_6_S5",
+  "adj": 2,
+  "adjoint_label": "6^{(0)}",
+  "window": {
+   "beta": [
+    0.45,
+    18.0
+   ],
+   "gamma": [
+    -18.0,
+    4.0
+   ]
+  },
+  "phases": [
+   {
+    "name": "disordered",
+    "points": 808,
+    "structure": {},
+    "beta": [
+     0.45,
+     11.25
+    ],
+    "gamma": [
+     -18.0,
+     3.0
+    ]
+   },
+   {
+    "name": "ordered",
+    "points": 735,
+    "structure": {},
+    "beta": [
+     1.35,
+     18.0
+    ],
+    "gamma": [
+     -11.0,
+     4.0
+    ]
+   },
+   {
+    "name": "links on S3",
+    "points": 135,
+    "structure": {},
+    "beta": [
+     11.7,
+     18.0
+    ],
+    "gamma": [
+     -18.0,
+     -10.5
+    ]
+   },
+   {
+    "name": "non-class (not a class function)",
+    "points": 118,
+    "structure": {
+     "pair {1,g}, <g> = Z12": 118
+    },
+    "beta": [
+     11.25,
+     18.0
+    ],
+    "gamma": [
+     -17.0,
+     -9.0
+    ]
+   },
+   {
+    "name": "links on Z4 (centre)",
+    "points": 4,
+    "structure": {},
+    "beta": [
+     0.45,
+     0.9
+    ],
+    "gamma": [
+     3.5,
+     4.0
+    ]
+   }
+  ],
+  "triple_points": [
+   {
+    "beta": 1.125,
+    "gamma": 3.25,
+    "phases": [
+     "disordered",
+     "links on Z4 (centre)",
+     "ordered"
+    ],
+    "exact": false
+   },
+   {
+    "beta": 11.024999999999999,
+    "gamma": -8.75,
+    "phases": [
+     "disordered",
+     "non-class (not a class function)",
+     "ordered"
+    ],
+    "exact": false
+   },
+   {
+    "beta": 11.475,
+    "gamma": -10.25,
+    "phases": [
+     "disordered",
+     "links on S3",
+     "non-class (not a class function)"
+    ],
+    "exact": false
+   }
+  ]
+ },
+ "S108_adj0": {
+  "diagram": "S108_adj0",
+  "unresolved_points": 0,
+  "group": "S108",
+  "adj": 0,
+  "adjoint_label": "[4.0, 4.0, 4.0, 1.0, -2.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]",
+  "window": {
+   "beta": [
+    0.4,
+    16.0
+   ],
+   "gamma": [
+    -20.0,
+    6.0
+   ]
+  },
+  "phases": [
+   {
+    "name": "ordered",
+    "points": 709,
+    "structure": {},
+    "beta": [
+     0.8,
+     16.0
+    ],
+    "gamma": [
+     -9.954545454545453,
+     6.0
+    ]
+   },
+   {
+    "name": "disordered",
+    "points": 570,
+    "structure": {},
+    "beta": [
+     0.4,
+     6.8
+    ],
+    "gamma": [
+     -20.0,
+     1.8636363636363633
+    ]
+   },
+   {
+    "name": "links on Z3",
+    "points": 514,
+    "structure": {},
+    "beta": [
+     7.2,
+     16.0
+    ],
+    "gamma": [
+     -20.0,
+     -4.636363636363635
+    ]
+   },
+   {
+    "name": "links on Z3 (centre)",
+    "points": 7,
+    "structure": {},
+    "beta": [
+     0.4,
+     0.4
+    ],
+    "gamma": [
+     2.454545454545457,
+     6.0
+    ]
+   }
+  ],
+  "triple_points": [
+   {
+    "beta": 7.154101651748787,
+    "gamma": -4.146137532364032,
+    "phases": [
+     "disordered",
+     "links on Z3",
+     "ordered"
+    ],
+    "exact": true
+   },
+   {
+    "beta": 0.6000000000000001,
+    "gamma": 2.1590909090909083,
+    "phases": [
+     "disordered",
+     "links on Z3 (centre)",
+     "ordered"
+    ],
+    "exact": false
+   }
+  ]
+ },
+ "S216_adj0": {
+  "diagram": "S216_adj0",
+  "unresolved_points": 1,
+  "group": "S216",
+  "adj": 0,
+  "adjoint_label": "[8.0, 8.0, 8.0, -1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]",
+  "window": {
+   "beta": [
+    0.4,
+    16.0
+   ],
+   "gamma": [
+    -20.0,
+    6.0
+   ]
+  },
+  "phases": [
+   {
+    "name": "disordered",
+    "points": 859,
+    "structure": {},
+    "beta": [
+     0.4,
+     13.6
+    ],
+    "gamma": [
+     -20.0,
+     2.454545454545457
+    ]
+   },
+   {
+    "name": "ordered",
+    "points": 715,
+    "structure": {},
+    "beta": [
+     0.8,
+     16.0
+    ],
+    "gamma": [
+     -10.545454545454545,
+     6.0
+    ]
+   },
+   {
+    "name": "links on Q8",
+    "points": 215,
+    "structure": {},
+    "beta": [
+     8.799999999999999,
+     16.0
+    ],
+    "gamma": [
+     -20.0,
+     -5.818181818181817
+    ]
+   },
+   {
+    "name": "links on Z3 (centre)",
+    "points": 6,
+    "structure": {},
+    "beta": [
+     0.4,
+     0.4
+    ],
+    "gamma": [
+     3.0454545454545467,
+     6.0
+    ]
+   },
+   {
+    "name": "non-class (not a class function)",
+    "points": 5,
+    "structure": {
+     "4 elements, generating Q8": 5
+    },
+    "beta": [
+     14.399999999999999,
+     16.0
+    ],
+    "gamma": [
+     -11.136363636363637,
+     -9.954545454545453
+    ]
+   }
+  ],
+  "triple_points": [
+   {
+    "beta": 8.511129613304266,
+    "gamma": -5.137580251735218,
+    "phases": [
+     "disordered",
+     "links on Q8",
+     "ordered"
+    ],
+    "exact": true
+   },
+   {
+    "beta": 0.6000000000000001,
+    "gamma": 2.7500000000000018,
+    "phases": [
+     "disordered",
+     "links on Z3 (centre)",
+     "ordered"
+    ],
+    "exact": false
+   },
+   {
+    "beta": 14.15,
+    "gamma": -9.732954545454545,
+    "phases": [
+     "links on Q8",
+     "non-class (not a class function)",
+     "ordered"
+    ],
+    "exact": false
+   }
+  ]
+ },
+ "S648_adj0": {
+  "diagram": "S648_adj0",
+  "unresolved_points": 0,
+  "group": "S648",
+  "adj": 0,
+  "adjoint_label": "[8.0, 8.0, 8.0, -1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, -1.0, -1.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]",
+  "window": {
+   "beta": [
+    0.4,
+    16.0
+   ],
+   "gamma": [
+    -20.0,
+    6.0
+   ]
+  },
+  "phases": [
+   {
+    "name": "disordered",
+    "points": 923,
+    "structure": {},
+    "beta": [
+     0.4,
+     13.6
+    ],
+    "gamma": [
+     -20.0,
+     3.0454545454545467
+    ]
+   },
+   {
+    "name": "ordered",
+    "points": 681,
+    "structure": {},
+    "beta": [
+     0.8,
+     16.0
+    ],
+    "gamma": [
+     -9.363636363636363,
+     6.0
+    ]
+   },
+   {
+    "name": "non-class (not a class function)",
+    "points": 191,
+    "structure": {
+     "3 elements, generating Z3^3": 156,
+     "pair {1,g}, <g> = Z9": 35
+    },
+    "beta": [
+     10.4,
+     16.0
+    ],
+    "gamma": [
+     -20.0,
+     -7.59090909090909
+    ]
+   },
+   {
+    "name": "links on Z3 (centre)",
+    "points": 5,
+    "structure": {},
+    "beta": [
+     0.4,
+     0.4
+    ],
+    "gamma": [
+     3.6363636363636367,
+     6.0
+    ]
+   }
+  ],
+  "triple_points": [
+   {
+    "beta": 0.7304677193951907,
+    "gamma": 3.583517308730071,
+    "phases": [
+     "disordered",
+     "links on Z3 (centre)",
+     "ordered"
+    ],
+    "exact": true
+   },
+   {
+    "beta": 10.104943770332675,
+    "gamma": -7.203467299178196,
+    "phases": [
+     "disordered",
+     "non-class (not a class function)",
+     "ordered"
+    ],
+    "exact": true
+   }
+  ]
+ },
+ "Z10_adj0": {
+  "diagram": "Z10_adj0",
+  "unresolved_points": 0,
+  "group": "Z10",
+  "adj": 0,
+  "adjoint_label": "charge 2",
+  "window": {
+   "beta": [
+    0.1,
+    4.0
+   ],
+   "gamma": [
+    -3.0,
+    2.0
+   ]
+  },
+  "phases": [
+   {
+    "name": "ordered",
+    "points": 1131,
+    "structure": {},
+    "beta": [
+     0.5,
+     4.0
+    ],
+    "gamma": [
+     -3.0,
+     2.0
+    ]
+   },
+   {
+    "name": "disordered",
+    "points": 447,
+    "structure": {},
+    "beta": [
+     0.1,
+     1.5
+    ],
+    "gamma": [
+     -3.0,
+     0.9772727272727271
+    ]
+   },
+   {
+    "name": "non-class (not a class function)",
+    "points": 186,
+    "structure": {
+     "pair {1,g}, <g> = Z10": 186
+    },
+    "beta": [
+     1.3,
+     4.0
+    ],
+    "gamma": [
+     -3.0,
+     -0.27272727272727293
+    ]
+   },
+   {
+    "name": "links on Z2",
+    "points": 36,
+    "structure": {},
+    "beta": [
+     0.1,
+     0.4
+    ],
+    "gamma": [
+     1.0909090909090908,
+     2.0
+    ]
+   }
+  ],
+  "triple_points": [
+   {
+    "beta": 0.4677467058671836,
+    "gamma": 1.0538851846383346,
+    "phases": [
+     "disordered",
+     "links on Z2",
+     "ordered"
+    ],
+    "exact": true
+   },
+   {
+    "beta": 1.2678060086173837,
+    "gamma": -0.2064650502355848,
+    "phases": [
+     "disordered",
+     "non-class (not a class function)",
+     "ordered"
+    ],
+    "exact": true
+   },
+   {
+    "beta": 1.315651683071628,
+    "gamma": -0.4577366911252813,
+    "phases": [
+     "disordered",
+     "non-class (not a class function)",
+     "ordered"
+    ],
+    "exact": true
+   },
+   {
+    "beta": 1.4480272306553612,
+    "gamma": -1.6873068314110717,
+    "phases": [
+     "disordered",
+     "non-class (not a class function)",
+     "ordered"
+    ],
+    "exact": true
+   }
+  ]
+ },
+ "Z11_adj0": {
+  "diagram": "Z11_adj0",
+  "unresolved_points": 0,
+  "group": "Z11",
+  "adj": 0,
+  "adjoint_label": "charge 2",
+  "window": {
+   "beta": [
+    0.1,
+    4.0
+   ],
+   "gamma": [
+    -3.0,
+    2.0
+   ]
+  },
+  "phases": [
+   {
+    "name": "ordered",
+    "points": 1078,
+    "structure": {},
+    "beta": [
+     0.1,
+     4.0
+    ],
+    "gamma": [
+     -3.0,
+     2.0
+    ]
+   },
+   {
+    "name": "disordered",
+    "points": 455,
+    "structure": {},
+    "beta": [
+     0.1,
+     1.5
+    ],
+    "gamma": [
+     -3.0,
+     1.2045454545454541
+    ]
+   },
+   {
+    "name": "non-class (not a class function)",
+    "points": 267,
+    "structure": {
+     "pair {1,g}, <g> = Z11": 267
+    },
+    "beta": [
+     1.3,
+     4.0
+    ],
+    "gamma": [
+     -3.0,
+     -0.27272727272727293
+    ]
+   }
+  ],
+  "triple_points": [
+   {
+    "beta": 1.2613230711640913,
+    "gamma": -0.17749004036407615,
+    "phases": [
+     "disordered",
+     "non-class (not a class function)",
+     "ordered"
+    ],
+    "exact": true
+   },
+   {
+    "beta": 1.3828471355463177,
+    "gamma": -0.9581756075180172,
+    "phases": [
+     "disordered",
+     "non-class (not a class function)",
+     "ordered"
+    ],
+    "exact": true
+   },
+   {
+    "beta": 1.297629224346996,
+    "gamma": -0.3546817325728036,
+    "phases": [
+     "disordered",
+     "non-class (not a class function)",
+     "ordered"
+    ],
+    "exact": true
+   }
+  ]
+ },
+ "Z12_adj0": {
+  "diagram": "Z12_adj0",
+  "unresolved_points": 0,
+  "group": "Z12",
+  "adj": 0,
+  "adjoint_label": "charge 2",
+  "window": {
+   "beta": [
+    0.1,
+    4.0
+   ],
+   "gamma": [
+    -3.0,
+    2.0
+   ]
+  },
+  "phases": [
+   {
+    "name": "ordered",
+    "points": 928,
+    "structure": {},
+    "beta": [
+     0.5,
+     4.0
+    ],
+    "gamma": [
+     -2.8863636363636362,
+     2.0
+    ]
+   },
+   {
+    "name": "disordered",
+    "points": 457,
+    "structure": {},
+    "beta": [
+     0.1,
+     1.5
+    ],
+    "gamma": [
+     -3.0,
+     1.0909090909090908
+    ]
+   },
+   {
+    "name": "non-class (not a class function)",
+    "points": 383,
+    "structure": {
+     "pair {1,g}, <g> = Z12": 383
+    },
+    "beta": [
+     1.3,
+     4.0
+    ],
+    "gamma": [
+     -3.0,
+     -0.27272727272727293
+    ]
+   },
+   {
+    "name": "links on Z2",
+    "points": 32,
+    "structure": {},
+    "beta": [
+     0.1,
+     0.4
+    ],
+    "gamma": [
+     1.2045454545454541,
+     2.0
+    ]
+   }
+  ],
+  "triple_points": [
+   {
+    "beta": 0.4776054024113226,
+    "gamma": 1.1433694115442328,
+    "phases": [
+     "disordered",
+     "links on Z2",
+     "ordered"
+    ],
+    "exact": true
+   },
+   {
+    "beta": 1.2561989799854534,
+    "gamma": -0.15532928142341498,
+    "phases": [
+     "disordered",
+     "non-class (not a class function)",
+     "ordered"
+    ],
+    "exact": true
+   },
+   {
+    "beta": 1.344039844752097,
+    "gamma": -0.6445084489331506,
+    "phases": [
+     "disordered",
+     "non-class (not a class function)",
+     "ordered"
+    ],
+    "exact": true
+   }
+  ]
+ },
+ "Z2_adj0": {
+  "diagram": "Z2_adj0",
+  "unresolved_points": 0,
+  "group": "Z2",
+  "adj": 0,
+  "adjoint_label": "charge 2",
+  "window": {
+   "beta": [
+    0.1,
+    4.0
+   ],
+   "gamma": [
+    -3.0,
+    2.0
+   ]
+  },
+  "phases": [
+   {
+    "name": "ordered",
+    "points": 1620,
+    "structure": {},
+    "beta": [
+     0.5,
+     4.0
+    ],
+    "gamma": [
+     -3.0,
+     2.0
+    ]
+   },
+   {
+    "name": "disordered",
+    "points": 180,
+    "structure": {},
+    "beta": [
+     0.1,
+     0.4
+    ],
+    "gamma": [
+     -3.0,
+     2.0
+    ]
+   }
+  ],
+  "triple_points": []
+ },
+ "Z3_adj0": {
+  "diagram": "Z3_adj0",
+  "unresolved_points": 0,
+  "group": "Z3",
+  "adj": 0,
+  "adjoint_label": "charge 2",
+  "window": {
+   "beta": [
+    0.1,
+    4.0
+   ],
+   "gamma": [
+    -3.0,
+    2.0
+   ]
+  },
+  "phases": [
+   {
+    "name": "ordered",
+    "points": 1185,
+    "structure": {},
+    "beta": [
+     0.1,
+     4.0
+    ],
+    "gamma": [
+     -3.0,
+     2.0
+    ]
+   },
+   {
+    "name": "disordered",
+    "points": 615,
+    "structure": {},
+    "beta": [
+     0.1,
+     3.6999999999999997
+    ],
+    "gamma": [
+     -3.0,
+     0.5227272727272725
+    ]
+   }
+  ],
+  "triple_points": []
+ },
+ "Z4_adj0": {
+  "diagram": "Z4_adj0",
+  "unresolved_points": 0,
+  "group": "Z4",
+  "adj": 0,
+  "adjoint_label": "charge 2",
+  "window": {
+   "beta": [
+    0.1,
+    4.0
+   ],
+   "gamma": [
+    -3.0,
+    2.0
+   ]
+  },
+  "phases": [
+   {
+    "name": "ordered",
+    "points": 958,
+    "structure": {},
+    "beta": [
+     0.5,
+     4.0
+    ],
+    "gamma": [
+     -1.8636363636363638,
+     2.0
+    ]
+   },
+   {
+    "name": "disordered",
+    "points": 427,
+    "structure": {},
+    "beta": [
+     0.1,
+     1.7
+    ],
+    "gamma": [
+     -3.0,
+     0.40909090909090917
+    ]
+   },
+   {
+    "name": "non-class (not a class function)",
+    "points": 359,
+    "structure": {
+     "pair {1,g}, <g> = Z4": 359
+    },
+    "beta": [
+     1.5,
+     4.0
+    ],
+    "gamma": [
+     -3.0,
+     -0.8409090909090908
+    ]
+   },
+   {
+    "name": "links on Z2",
+    "points": 56,
+    "structure": {},
+    "beta": [
+     0.1,
+     0.4
+    ],
+    "gamma": [
+     0.5227272727272725,
+     2.0
+    ]
+   }
+  ],
+  "triple_points": [
+   {
+    "beta": 0.4618274192984173,
+    "gamma": 0.4592009159658598,
+    "phases": [
+     "disordered",
+     "links on Z2",
+     "ordered"
+    ],
+    "exact": true
+   },
+   {
+    "beta": 1.4449768915330163,
+    "gamma": -0.759713736095552,
+    "phases": [
+     "disordered",
+     "non-class (not a class function)",
+     "ordered"
+    ],
+    "exact": true
+   }
+  ]
+ },
+ "Z5_adj0": {
+  "diagram": "Z5_adj0",
+  "unresolved_points": 0,
+  "group": "Z5",
+  "adj": 0,
+  "adjoint_label": "charge 2",
+  "window": {
+   "beta": [
+    0.1,
+    4.0
+   ],
+   "gamma": [
+    -3.0,
+    2.0
+   ]
+  },
+  "phases": [
+   {
+    "name": "ordered",
+    "points": 915,
+    "structure": {},
+    "beta": [
+     0.1,
+     4.0
+    ],
+    "gamma": [
+     -1.4090909090909092,
+     2.0
+    ]
+   },
+   {
+    "name": "non-class (not a class function)",
+    "points": 478,
+    "structure": {
+     "pair {1,g}, <g> = Z5": 478
+    },
+    "beta": [
+     1.4,
+     4.0
+    ],
+    "gamma": [
+     -3.0,
+     -0.6136363636363638
+    ]
+   },
+   {
+    "name": "disordered",
+    "points": 407,
+    "structure": {},
+    "beta": [
+     0.1,
+     1.4
+    ],
+    "gamma": [
+     -3.0,
+     0.8636363636363633
+    ]
+   }
+  ],
+  "triple_points": [
+   {
+    "beta": 1.3317457254947396,
+    "gamma": -0.529972382011654,
+    "phases": [
+     "disordered",
+     "non-class (not a class function)",
+     "ordered"
+    ],
+    "exact": true
+   }
+  ]
+ },
+ "Z6_adj0": {
+  "diagram": "Z6_adj0",
+  "unresolved_points": 0,
+  "group": "Z6",
+  "adj": 0,
+  "adjoint_label": "charge 2",
+  "window": {
+   "beta": [
+    0.1,
+    4.0
+   ],
+   "gamma": [
+    -3.0,
+    2.0
+   ]
+  },
+  "phases": [
+   {
+    "name": "ordered",
+    "points": 831,
+    "structure": {},
+    "beta": [
+     0.5,
+     4.0
+    ],
+    "gamma": [
+     -1.1818181818181819,
+     2.0
+    ]
+   },
+   {
+    "name": "non-class (not a class function)",
+    "points": 513,
+    "structure": {
+     "pair {1,g}, <g> = Z6": 513
+    },
+    "beta": [
+     1.4,
+     4.0
+    ],
+    "gamma": [
+     -3.0,
+     -0.5
+    ]
+   },
+   {
+    "name": "disordered",
+    "points": 408,
+    "structure": {},
+    "beta": [
+     0.1,
+     1.5
+    ],
+    "gamma": [
+     -3.0,
+     0.6363636363636362
+    ]
+   },
+   {
+    "name": "links on Z2",
+    "points": 48,
+    "structure": {},
+    "beta": [
+     0.1,
+     0.4
+    ],
+    "gamma": [
+     0.75,
+     2.0
+    ]
+   }
+  ],
+  "triple_points": [
+   {
+    "beta": 0.4606744513271409,
+    "gamma": 0.7304663247403335,
+    "phases": [
+     "disordered",
+     "links on Z2",
+     "ordered"
+    ],
+    "exact": true
+   },
+   {
+    "beta": 1.3116334067713722,
+    "gamma": -0.43523443857848226,
+    "phases": [
+     "disordered",
+     "non-class (not a class function)",
+     "ordered"
+    ],
+    "exact": true
+   }
+  ]
+ },
+ "Z7_adj0": {
+  "diagram": "Z7_adj0",
+  "unresolved_points": 0,
+  "group": "Z7",
+  "adj": 0,
+  "adjoint_label": "charge 2",
+  "window": {
+   "beta": [
+    0.1,
+    4.0
+   ],
+   "gamma": [
+    -3.0,
+    2.0
+   ]
+  },
+  "phases": [
+   {
+    "name": "ordered",
+    "points": 865,
+    "structure": {},
+    "beta": [
+     0.1,
+     4.0
+    ],
+    "gamma": [
+     -3.0,
+     2.0
+    ]
+   },
+   {
+    "name": "non-class (not a class function)",
+    "points": 502,
+    "structure": {
+     "pair {1,g}, <g> = Z7": 502
+    },
+    "beta": [
+     1.4,
+     4.0
+    ],
+    "gamma": [
+     -3.0,
+     -0.38636363636363624
+    ]
+   },
+   {
+    "name": "disordered",
+    "points": 433,
+    "structure": {},
+    "beta": [
+     0.1,
+     1.5
+    ],
+    "gamma": [
+     -3.0,
+     1.0909090909090908
+    ]
+   }
+  ],
+  "triple_points": [
+   {
+    "beta": 1.2918648076598127,
+    "gamma": -0.32845382460592343,
+    "phases": [
+     "disordered",
+     "non-class (not a class function)",
+     "ordered"
+    ],
+    "exact": true
+   },
+   {
+    "beta": 1.4758124551839316,
+    "gamma": -2.1065114793902966,
+    "phases": [
+     "disordered",
+     "non-class (not a class function)",
+     "ordered"
+    ],
+    "exact": true
+   }
+  ]
+ },
+ "Z8_adj0": {
+  "diagram": "Z8_adj0",
+  "unresolved_points": 1,
+  "group": "Z8",
+  "adj": 0,
+  "adjoint_label": "charge 2",
+  "window": {
+   "beta": [
+    0.1,
+    4.0
+   ],
+   "gamma": [
+    -3.0,
+    2.0
+   ]
+  },
+  "phases": [
+   {
+    "name": "ordered",
+    "points": 955,
+    "structure": {},
+    "beta": [
+     0.5,
+     4.0
+    ],
+    "gamma": [
+     -3.0,
+     2.0
+    ]
+   },
+   {
+    "name": "disordered",
+    "points": 436,
+    "structure": {},
+    "beta": [
+     0.1,
+     1.5
+    ],
+    "gamma": [
+     -3.0,
+     0.8636363636363633
+    ]
+   },
+   {
+    "name": "non-class (not a class function)",
+    "points": 369,
+    "structure": {
+     "pair {1,g}, <g> = Z8": 369
+    },
+    "beta": [
+     1.4,
+     4.0
+    ],
+    "gamma": [
+     -3.0,
+     -0.38636363636363624
+    ]
+   },
+   {
+    "name": "links on Z2",
+    "points": 40,
+    "structure": {},
+    "beta": [
+     0.1,
+     0.4
+    ],
+    "gamma": [
+     0.9772727272727271,
+     2.0
+    ]
+   }
+  ],
+  "triple_points": [
+   {
+    "beta": 0.46254657373006824,
+    "gamma": 0.918401831931721,
+    "phases": [
+     "disordered",
+     "links on Z2",
+     "ordered"
+    ],
+    "exact": true
+   },
+   {
+    "beta": 1.3848991109361528,
+    "gamma": -0.9766440747366038,
+    "phases": [
+     "disordered",
+     "non-class (not a class function)",
+     "ordered"
+    ],
+    "exact": true
+   },
+   {
+    "beta": 1.35,
+    "gamma": -0.32954545454545436,
+    "phases": [
+     "disordered",
+     "non-class (not a class function)",
+     "ordered"
+    ],
+    "exact": false
+   }
+  ]
+ },
+ "Z9_adj0": {
+  "diagram": "Z9_adj0",
+  "unresolved_points": 0,
+  "group": "Z9",
+  "adj": 0,
+  "adjoint_label": "charge 2",
+  "window": {
+   "beta": [
+    0.1,
+    4.0
+   ],
+   "gamma": [
+    -3.0,
+    2.0
+   ]
+  },
+  "phases": [
+   {
+    "name": "ordered",
+    "points": 1127,
+    "structure": {},
+    "beta": [
+     0.1,
+     4.0
+    ],
+    "gamma": [
+     -3.0,
+     2.0
+    ]
+   },
+   {
+    "name": "disordered",
+    "points": 450,
+    "structure": {},
+    "beta": [
+     0.1,
+     1.5
+    ],
+    "gamma": [
+     -3.0,
+     1.2045454545454541
+    ]
+   },
+   {
+    "name": "non-class (not a class function)",
+    "points": 223,
+    "structure": {
+     "pair {1,g}, <g> = Z9": 223
+    },
+    "beta": [
+     1.3,
+     4.0
+    ],
+    "gamma": [
+     -2.4318181818181817,
+     -0.27272727272727293
+    ]
+   }
+  ],
+  "triple_points": [
+   {
+    "beta": 1.3422927583219342,
+    "gamma": -0.6320518350951635,
+    "phases": [
+     "disordered",
+     "non-class (not a class function)",
+     "ordered"
+    ],
+    "exact": true
+   },
+   {
+    "beta": 1.25,
+    "gamma": -0.21590909090909105,
+    "phases": [
+     "disordered",
+     "non-class (not a class function)",
+     "ordered"
+    ],
+    "exact": false
+   }
+  ]
+ },
+ "SL2_9_d_C2_adj1": {
+  "diagram": "SL2_9_d_C2_adj1",
+  "unresolved_points": 2,
+  "group": "SL2_9_d_C2",
+  "adj": 1,
+  "adjoint_label": "10^{(0)}",
+  "window": {
+   "beta": [
+    0.45,
+    18.0
+   ],
+   "gamma": [
+    -16.0,
+    4.0
+   ]
+  },
+  "phases": [
+   {
+    "name": "disordered",
+    "points": 877,
+    "structure": {},
+    "beta": [
+     0.45,
+     13.5
+    ],
+    "gamma": [
+     -16.0,
+     3.545454545454543
+    ]
+   },
+   {
+    "name": "ordered",
+    "points": 765,
+    "structure": {},
+    "beta": [
+     1.35,
+     18.0
+    ],
+    "gamma": [
+     -11.0,
+     4.0
+    ]
+   },
+   {
+    "name": "non-class (not a class function)",
+    "points": 156,
+    "structure": {
+     "pair {1,g}, <g> = Z6": 156
+    },
+    "beta": [
+     12.15,
+     18.0
+    ],
+    "gamma": [
+     -16.0,
+     -9.181818181818182
+    ]
+   },
+   {
+    "name": "links on Z4 (centre)",
+    "points": 2,
+    "structure": {},
+    "beta": [
+     0.45,
+     0.9
+    ],
+    "gamma": [
+     4.0,
+     4.0
+    ]
+   }
+  ],
+  "triple_points": [
+   {
+    "beta": 0.9184018743715134,
+    "gamma": 3.9240693115703937,
+    "phases": [
+     "disordered",
+     "links on Z4 (centre)",
+     "ordered"
+    ],
+    "exact": true
+   },
+   {
+    "beta": 11.97334957671175,
+    "gamma": -9.044102092599505,
+    "phases": [
+     "disordered",
+     "non-class (not a class function)",
+     "ordered"
+    ],
+    "exact": true
+   }
+  ]
+ },
+ "S1080_adj0": {
+  "diagram": "S1080_adj0",
+  "unresolved_points": 0,
+  "group": "S1080",
+  "adj": 0,
+  "adjoint_label": "[8.0, 1.6180339887, 0.0, 0.0, 0.0, -0.6180339887, -0.6180339887, -1.0, -1.0, 0.0, 0.0, -0.6180339887, 1.6180339887, 1.6180339887, 0.0, 8.0, 8.0]",
+  "window": {
+   "beta": [
+    0.4,
+    16.0
+   ],
+   "gamma": [
+    -20.0,
+    6.0
+   ]
+  },
+  "phases": [
+   {
+    "name": "disordered",
+    "points": 952,
+    "structure": {},
+    "beta": [
+     0.4,
+     13.6
+    ],
+    "gamma": [
+     -20.0,
+     3.6363636363636367
+    ]
+   },
+   {
+    "name": "ordered",
+    "points": 686,
+    "structure": {},
+    "beta": [
+     0.8,
+     16.0
+    ],
+    "gamma": [
+     -9.954545454545453,
+     6.0
+    ]
+   },
+   {
+    "name": "non-class (not a class function)",
+    "points": 158,
+    "structure": {
+     "pair {1,g}, <g> = Z5": 136,
+     "3 elements, generating order 1080": 22
+    },
+    "beta": [
+     11.6,
+     16.0
+    ],
+    "gamma": [
+     -20.0,
+     -9.363636363636363
+    ]
+   },
+   {
+    "name": "links on Z3 (centre)",
+    "points": 4,
+    "structure": {},
+    "beta": [
+     0.4,
+     0.4
+    ],
+    "gamma": [
+     4.22727272727273,
+     6.0
+    ]
+   }
+  ],
+  "triple_points": [
+   {
+    "beta": 0.6000000000000001,
+    "gamma": 3.9318181818181817,
+    "phases": [
+     "disordered",
+     "links on Z3 (centre)",
+     "ordered"
+    ],
+    "exact": false
+   },
+   {
+    "beta": 11.399999999999999,
+    "gamma": -9.068181818181818,
+    "phases": [
+     "disordered",
+     "non-class (not a class function)",
+     "ordered"
+    ],
+    "exact": false
+   }
+  ]
+ },
+ "SL2_9_d_C2_d_C2_adj0": {
+  "diagram": "SL2_9_d_C2_d_C2_adj0",
+  "unresolved_points": 0,
+  "group": "SL2_9_d_C2_d_C2",
+  "adj": 0,
+  "adjoint_label": "5^{(2)}",
+  "window": {
+   "beta": [
+    0.55,
+    22.0
+   ],
+   "gamma": [
+    -24.0,
+    4.0
+   ]
+  },
+  "phases": [
+   {
+    "name": "disordered",
+    "points": 863,
+    "structure": {},
+    "beta": [
+     0.55,
+     14.299999999999999
+    ],
+    "gamma": [
+     -24.0,
+     4.0
+    ]
+   },
+   {
+    "name": "ordered",
+    "points": 587,
+    "structure": {},
+    "beta": [
+     1.65,
+     22.0
+    ],
+    "gamma": [
+     -12.545454545454545,
+     4.0
+    ]
+   },
+   {
+    "name": "links on Z3",
+    "points": 249,
+    "structure": {},
+    "beta": [
+     12.1,
+     22.0
+    ],
+    "gamma": [
+     -20.18181818181818,
+     -6.81818181818182
+    ]
+   },
+   {
+    "name": "non-class (not a class function)",
+    "points": 101,
+    "structure": {
+     "3 elements, generating Z3": 36,
+     "4 elements, generating order 48": 35,
+     "pair {1,g}, <g> = Z2": 30
+    },
+    "beta": [
+     14.85,
+     22.0
+    ],
+    "gamma": [
+     -24.0,
+     -19.545454545454547
+    ]
+   }
+  ],
+  "triple_points": [
+   {
+    "beta": 11.543586834040862,
+    "gamma": -6.25688731149317,
+    "phases": [
+     "disordered",
+     "links on Z3",
+     "ordered"
+    ],
+    "exact": true
+   },
+   {
+    "beta": 14.575,
+    "gamma": -20.5,
+    "phases": [
+     "disordered",
+     "links on Z3",
+     "non-class (not a class function)"
+    ],
+    "exact": false
+   }
+  ]
+ },
+ "SL2_9_d_C2_adj0": {
+  "diagram": "SL2_9_d_C2_adj0",
+  "unresolved_points": 1,
+  "group": "SL2_9_d_C2",
+  "adj": 0,
+  "adjoint_label": "5^{(0)}",
+  "window": {
+   "beta": [
+    0.65,
+    26.0
+   ],
+   "gamma": [
+    -30.0,
+    4.0
+   ]
+  },
+  "phases": [
+   {
+    "name": "disordered",
+    "points": 719,
+    "structure": {},
+    "beta": [
+     0.65,
+     13.65
+    ],
+    "gamma": [
+     -30.0,
+     3.2272727272727266
+    ]
+   },
+   {
+    "name": "ordered",
+    "points": 572,
+    "structure": {},
+    "beta": [
+     1.3,
+     26.0
+    ],
+    "gamma": [
+     -15.318181818181818,
+     4.0
+    ]
+   },
+   {
+    "name": "non-class (not a class function)",
+    "points": 280,
+    "structure": {
+     "pair {1,g}, <g> = Z3": 200,
+     "3 elements, generating Z3": 61,
+     "links on Z3": 19
+    },
+    "beta": [
+     13.0,
+     26.0
+    ],
+    "gamma": [
+     -30.0,
+     -14.545454545454547
+    ]
+   },
+   {
+    "name": "links on Z3",
+    "points": 228,
+    "structure": {},
+    "beta": [
+     11.05,
+     26.0
+    ],
+    "gamma": [
+     -24.59090909090909,
+     -6.045454545454547
+    ]
+   },
+   {
+    "name": "links on Z4 (centre)",
+    "points": 1,
+    "structure": {},
+    "beta": [
+     0.65,
+     0.65
+    ],
+    "gamma": [
+     4.0,
+     4.0
+    ]
+   }
+  ],
+  "triple_points": [
+   {
+    "beta": 0.9184207620899266,
+    "gamma": 3.9240496064634716,
+    "phases": [
+     "disordered",
+     "links on Z4 (centre)",
+     "ordered"
+    ],
+    "exact": true
+   },
+   {
+    "beta": 10.45717245291527,
+    "gamma": -5.632441105694548,
+    "phases": [
+     "disordered",
+     "links on Z3",
+     "ordered"
+    ],
+    "exact": true
+   },
+   {
+    "beta": 12.675,
+    "gamma": -14.15909090909091,
+    "phases": [
+     "disordered",
+     "links on Z3",
+     "non-class (not a class function)"
+    ],
+    "exact": false
+   }
+  ]
+ },
+ "SL2_9_d_C2_d_C2_adj1": {
+  "diagram": "SL2_9_d_C2_d_C2_adj1",
+  "unresolved_points": 0,
+  "group": "SL2_9_d_C2_d_C2",
+  "adj": 1,
+  "adjoint_label": "10^{(3)}",
+  "window": {
+   "beta": [
+    0.45,
+    18.0
+   ],
+   "gamma": [
+    -14.0,
+    4.0
+   ]
+  },
+  "phases": [
+   {
+    "name": "disordered",
+    "points": 904,
+    "structure": {},
+    "beta": [
+     0.45,
+     14.4
+    ],
+    "gamma": [
+     -14.0,
+     4.0
+    ]
+   },
+   {
+    "name": "ordered",
+    "points": 805,
+    "structure": {},
+    "beta": [
+     1.35,
+     18.0
+    ],
+    "gamma": [
+     -11.136363636363637,
+     4.0
+    ]
+   },
+   {
+    "name": "non-class (not a class function)",
+    "points": 91,
+    "structure": {
+     "pair {1,g}, <g> = Z6": 91
+    },
+    "beta": [
+     13.5,
+     18.0
+    ],
+    "gamma": [
+     -14.0,
+     -9.5
+    ]
+   }
+  ],
+  "triple_points": [
+   {
+    "beta": 13.274999999999999,
+    "gamma": -9.295454545454547,
+    "phases": [
+     "disordered",
+     "non-class (not a class function)",
+     "ordered"
+    ],
+    "exact": false
+   }
+  ]
+ },
+ "2_A7_adj0": {
+  "diagram": "2_A7_adj0",
+  "unresolved_points": 0,
+  "group": "2_A7",
+  "adj": 0,
+  "adjoint_label": "15^{(0)}",
+  "window": {
+   "beta": [
+    0.55,
+    22.0
+   ],
+   "gamma": [
+    -22.0,
+    4.0
+   ]
+  },
+  "phases": [
+   {
+    "name": "disordered",
+    "points": 1012,
+    "structure": {},
+    "beta": [
+     0.55,
+     19.25
+    ],
+    "gamma": [
+     -22.0,
+     4.0
+    ]
+   },
+   {
+    "name": "ordered",
+    "points": 679,
+    "structure": {},
+    "beta": [
+     2.2,
+     22.0
+    ],
+    "gamma": [
+     -14.909090909090908,
+     4.0
+    ]
+   },
+   {
+    "name": "non-class (not a class function)",
+    "points": 109,
+    "structure": {
+     "5 elements, generating order 720": 57,
+     "3 elements, generating SL(2,3)": 30,
+     "4 elements, generating order 120": 22
+    },
+    "beta": [
+     16.499999999999996,
+     22.0
+    ],
+    "gamma": [
+     -22.0,
+     -12.545454545454545
+    ]
+   }
+  ],
+  "triple_points": [
+   {
+    "beta": 16.224999999999998,
+    "gamma": -12.25,
+    "phases": [
+     "disordered",
+     "non-class (not a class function)",
+     "ordered"
+    ],
+    "exact": false
+   }
+  ]
+ }
+}

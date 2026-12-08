@@ -1,0 +1,15 @@
+{
+ "points": 430,
+ "worse": 1,
+ "other_phase": 0,
+ "worst": [
+  {
+   "beta": 7.6,
+   "gamma": -10.0,
+   "gain": 0.0034758440313353844,
+   "stored": "('NC',)",
+   "found": "('NC',)",
+   "n_starts": 53
+  }
+ ]
+}
