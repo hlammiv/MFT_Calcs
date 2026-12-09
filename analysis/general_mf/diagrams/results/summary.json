@@ -2883,7 +2883,7 @@
    },
    {
     "name": "ordered",
-    "points": 679,
+    "points": 678,
     "structure": {},
     "beta": [
      2.2,
@@ -2896,11 +2896,11 @@
    },
    {
     "name": "non-class (not a class function)",
-    "points": 109,
+    "points": 110,
     "structure": {
      "5 elements, generating order 720": 57,
-     "3 elements, generating SL(2,3)": 30,
-     "4 elements, generating order 120": 22
+     "4 elements, generating order 120": 29,
+     "3 elements, generating SL(2,3)": 24
     },
     "beta": [
      16.499999999999996,

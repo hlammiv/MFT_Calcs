@@ -1,0 +1,6 @@
+raw/
+raw_ti/
+*.log
+__pycache__/
+*.sh
+results/cycles_*

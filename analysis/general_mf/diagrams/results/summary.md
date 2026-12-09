@@ -5,8 +5,8 @@ window beta [0.55, 22.0], gamma [-22.0, 4.0]; 0 grid points in islands smaller t
 | phase | grid points | beta range | gamma range |
 |---|---|---|---|
 | disordered | 1012 | 0.55-19.25 | -22.00-4.00 |
-| ordered | 679 | 2.20-22.00 | -14.91-4.00 |
-| non-class (not a class function) | 109 | 16.50-22.00 | -22.00--12.55 |
+| ordered | 678 | 2.20-22.00 | -14.91-4.00 |
+| non-class (not a class function) | 110 | 16.50-22.00 | -22.00--12.55 |
 
 | triple point (beta, gamma) | phases |
 |---|---|
