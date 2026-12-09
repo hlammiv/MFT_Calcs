@@ -4,3 +4,4 @@ raw_ti/
 __pycache__/
 *.sh
 results/cycles_*
+logs_ti/
