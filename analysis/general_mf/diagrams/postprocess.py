@@ -81,6 +81,53 @@ def phase_colour(name):
     return SUBCOL.get(h, "#e9e1d3")
 
 
+
+def boundary_polylines(P, cell, triples=(), pair=None, link=3.0):
+    """Order scattered boundary points into polylines: connect points within `link` fine cells, and in
+    each connected piece follow the longest path of its minimum spanning tree. Ends within two fine
+    cells... of a triple point of the same two phases are extended to it."""
+    from scipy.spatial import cKDTree
+    from scipy.sparse import coo_matrix
+    from scipy.sparse.csgraph import connected_components, minimum_spanning_tree, shortest_path
+    Z = P / np.asarray(cell, float)
+    pr = cKDTree(Z).query_pairs(link, output_type="ndarray")
+    out = []
+    if not len(pr):
+        return out
+    w = np.hypot(*(Z[pr[:, 0]] - Z[pr[:, 1]]).T) + 1e-9
+    G = coo_matrix((w, (pr[:, 0], pr[:, 1])), shape=(len(Z), len(Z))).tocsr()
+    nc, comp = connected_components(G, directed=False)
+    T = minimum_spanning_tree(G)
+    T = T + T.T
+    tp = np.array([(t["beta"], t["gamma"]) for t in triples if pair is None or set(pair) <= set(t["keys"])], float).reshape(-1, 2)
+    for c in range(nc):
+        idx = np.flatnonzero(comp == c)
+        if len(idx) < 3:
+            continue
+        sub = T[idx][:, idx]
+        d0 = shortest_path(sub, directed=False, indices=0)
+        a = int(np.argmax(np.where(np.isfinite(d0), d0, -1)))
+        da, pred = shortest_path(sub, directed=False, indices=a, return_predecessors=True)
+        b = int(np.argmax(np.where(np.isfinite(da), da, -1)))
+        path = [b]
+        while path[-1] != a:
+            path.append(pred[path[-1]])
+        Q = P[idx[path]]
+        if len(Q) >= 5:   # light smoothing of bisection noise; the ends are kept fixed
+            Qs = Q.copy()
+            Qs[1:-1] = (Q[:-2] + 2 * Q[1:-1] + Q[2:]) / 4
+            Q = Qs
+        for end in (0, -1):
+            if len(tp):
+                dd = np.hypot(*((tp - Q[end]) / cell).T)
+                if dd.min() < 2.5 * link:
+                    q = tp[dd.argmin()][None]
+                    Q = np.vstack([q, Q]) if end == 0 else np.vstack([Q, q])
+        out.append(Q)
+    return out
+
+HERE_PP = Path(__file__).resolve().parent
+
 class Diagram:
     def __init__(self, base):
         self.base = base
@@ -368,8 +415,14 @@ class Diagram:
             i = np.abs(self.bs - b).argmin(); j = np.abs(self.gs - ga).argmin()
             nb_ = self.N[max(0, i - 1):i + 2, max(0, j - 1):j + 2]
             return all(n in ("ordered", "disordered") for n in nb_.ravel())
+        if self.trace and "cells" in self.trace:
+            bf_, gf_, NF_ = self.fine_names()
+            def is_class_pt(b, ga):   # the ridge lives inside the ordered phase: test the point itself
+                return NF_[np.abs(bf_ - b).argmin(), np.abs(gf_ - ga).argmin()] == "ordered"
+        else:
+            is_class_pt = is_class
         first = np.array([(b, ga) for b, ga, _, _ in L if is_class(b, ga)])
-        ridge = np.array([(b, ga) for b, ga in ridge if is_class(b, ga)]).reshape(-1, 2)
+        ridge = np.array([(b, ga) for b, ga in ridge if is_class_pt(b, ga)]).reshape(-1, 2)
         # keep only ridges that form long connected lines (in frozen regions the criterion is noise)
         if len(ridge):
             from scipy.spatial import cKDTree
@@ -386,6 +439,23 @@ class Diagram:
                     keep |= m   # spans a fifth of the window, about one point per beta row
             ridge = ridge[keep]
         return first.reshape(-1, 2), ridge, (bb[1] - bb[0], gg[1] - gg[0])
+
+    def ridge_end(self):
+        """(beta, gamma) where the kink ridge meets the first-order line, from analysis/triple_points
+        (root-solved on the ordered branch), or None."""
+        import json
+        d = HERE_PP.parents[1] / "triple_points" / "results"
+        g, a = self.base.rsplit("_adj", 1)
+        for f, key in ((d / "SU_ridge_triple_points.json", f"{g}_{a}"), (d / "ZN_ridge_triple_points.json", f"{g}_kink")):
+            try:
+                J = json.load(open(f))
+            except OSError:
+                continue
+            e = J.get(key)
+            e = e.get("kink", e) if isinstance(e, dict) else None
+            if e and e.get("beta") is not None and e["gamma"] < 0.5:
+                return np.array([e["beta"], e["gamma"]])
+        return None
 
     def plot(self, path):
         import matplotlib
@@ -429,14 +499,31 @@ class Diagram:
                     for k_, l_ in ((i_ + 1, j_), (i_, j_ + 1)):
                         if k_ < NF.shape[0] and l_ < NF.shape[1] and NF[i_, j_] != NF[k_, l_]:
                             done.add(tuple(sorted((NF[i_, j_], NF[k_, l_]))))
+            pts_by_pair = self.boundary_points()
+            tps = self.triples()
             for A, B in done:
                 ks = kinds.get((A, B), [])
                 style = "--" if ks and np.mean([k == "first" for k in ks]) < 0.5 else "-"
+                P = np.array([p for p, _ in pts_by_pair.get((A, B), [])], float).reshape(-1, 2)
+                cell = (bf[1] - bf[0], gf[1] - gf[0])
+                drawn = np.zeros((len(bf), len(gf)), bool)
+                if len(P) >= 3:
+                    # the bisected boundary points are accurate to the bisection tolerance: draw the line
+                    # through them, not along the fine grid (whose contours are staircases)
+                    for seg in boundary_polylines(P, cell, tps, (A, B)):
+                        ax.plot(seg[:, 0], seg[:, 1], color="k", lw=1.0, ls=style)
+                        from scipy.spatial import cKDTree
+                        Bg, Gg = np.meshgrid(bf, gf, indexing="ij")
+                        dist, _ = cKDTree(seg / cell).query(np.c_[Bg.ravel() / cell[0], Gg.ravel() / cell[1]])
+                        drawn |= (dist < 2.5).reshape(drawn.shape)
                 from scipy.ndimage import gaussian_filter
                 inA, inB = (NF == A).astype(float), (NF == B).astype(float)
                 sA, sB = gaussian_filter(inA, 1.0), gaussian_filter(inB, 1.0)
-                # the A-B boundary: where the smoothed indicators balance, close to both phases
-                Z = np.ma.masked_where((sA + sB) < 0.5, sA - sB)
+                # the A-B boundary where no bisected points cover it: where the smoothed indicators
+                # balance, close to both phases
+                Z = np.ma.masked_where(((sA + sB) < 0.5) | drawn, sA - sB)
+                if Z.mask.all():
+                    continue
                 ax.contour(bf, gf, Z.T, levels=[0.0], colors="k", linewidths=1.0, linestyles=style)
         else:
             for pair, pts in self.coarse_boundary_points().items():
@@ -452,7 +539,11 @@ class Diagram:
         # the dots show), broken where consecutive points are more than 2.5 cells apart
         if len(ridge):
             P = ridge[np.argsort(ridge[:, 0])]
+            end = self.ridge_end()
+            if end is not None and np.hypot((P[0, 0] - end[0]) / cb, (P[0, 1] - end[1]) / cg) < 0.25 * len(P):
+                P = np.vstack([end[None], P[P[:, 0] > end[0]]])   # extend to where the ridge meets the line
             gap = np.r_[True, np.hypot(*(np.diff(P / [cb, cg], axis=0)).T) > 2.5]
+            gap[1] = gap[1] and end is None
             for seg in np.split(P, np.flatnonzero(gap)[1:]):
                 if len(seg) > 1:
                     ax.plot(seg[:, 0], seg[:, 1], ":", color="#2166ac", lw=1.2)
