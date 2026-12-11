@@ -24,6 +24,8 @@ import diagram as dg  # noqa: E402
 TIER = 0.05
 ISLAND = 4   # regions smaller than this many grid points are treated as unresolved
 NONCLASS = "non-class (not a class function)"
+# legend text: for Z_N every distribution is a class function, so NC means "outside the class ansatz"
+DISPLAY = {NONCLASS: "non-class (NC): outside the class ansatz"}
 TEX = {"BT": r"$\mathbb{BT}$", "BO": r"$\mathbb{BO}$", "BI": r"$\mathbb{BI}$",
        "S108": r"$\Sigma(36\times3)$", "S216": r"$\Sigma(72\times3)$", "S648": r"$\Sigma(216\times3)$",
        "S1080": r"$\Sigma(360\times3)$", "A5": r"$A_5$", "A5_d_C8": r"$A_5\rtimes C_8$",
@@ -551,7 +553,7 @@ class Diagram:
             ax.plot(t["beta"], t["gamma"], "o", ms=ms, zorder=5, color="#b2182b",
                     mfc="#b2182b" if t["exact"] else "none")
         ax.axhline(0, color="#888888", lw=0.5, zorder=0)
-        hand = [Patch(facecolor=c, edgecolor="#999999", label=k) for k, c in zip(keys, cols)]
+        hand = [Patch(facecolor=c, edgecolor="#999999", label=DISPLAY.get(k, k)) for k, c in zip(keys, cols)]
         hand += [Line2D([], [], color="k", label="first order"), Line2D([], [], color="k", ls="--", label="continuous"),
                  Line2D([], [], color="#2166ac", ls=":", lw=1.2, label="class-ansatz ridge (kink)"),
                  Line2D([], [], marker="o", ls="", color="#b2182b", label="triple point"),
